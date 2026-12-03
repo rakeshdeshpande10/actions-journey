@@ -1,0 +1,9 @@
+name: hello workflow
+on:
+  push:
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greeting
+        run: echo "Hello"
