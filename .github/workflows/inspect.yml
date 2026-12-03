@@ -1,0 +1,17 @@
+name: inspect workflow
+on:
+  push: 
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Kernel details
+        run: |
+          uname -a
+          ls
+
+      - name: Count of files
+        run: ls | wc -l
